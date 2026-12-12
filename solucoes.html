@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo de soluções de IA | Leandro Vieira</title>
+<meta name="description" content="Catálogo de soluções de IA para vendas e atendimento: agente de WhatsApp, social selling no Instagram, agente de agendamento, qualificação de leads e plataformas sob medida, com simulações animadas.">
+<meta property="og:title" content="Catálogo de soluções de IA | Leandro Vieira">
+<meta property="og:description" content="Cinco soluções de IA para vender, atender e operar, cada uma com uma simulação animada do fluxo.">
+<meta property="og:type" content="website">
+<style>
+  :root {
+    --bg: #12151C;
+    --bg-soft: #1a1f2a;
+    --bg-deep: #0d1016;
+    --line: #2a3140;
+    --text: #e8ebf0;
+    --muted: #9aa3b2;
+    --accent: #A8D900;
+    --accent-dim: #7ABF2E;
+    --warn: #e6b422;
+    --cold: #6b7585;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7; font-size: 17px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  header.top {
+    position: sticky; top: 0; z-index: 20;
+    background: rgba(18,21,28,.92); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  header.top .wrap { display: flex; justify-content: space-between; align-items: center; height: 60px; }
+  header.top .brand { font-family: Georgia, "Times New Roman", serif; font-size: 1.05rem; color: var(--text); }
+  header.top nav a { color: var(--muted); margin-left: 22px; font-size: .92rem; }
+  header.top nav a:hover, header.top nav a.on { color: var(--accent); text-decoration: none; }
+
+  .hero { padding: 80px 0 40px; }
+  .eyebrow { color: var(--accent); font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 18px; }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 400;
+    font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin-bottom: 22px; max-width: 820px;
+  }
+  .lead { color: var(--muted); font-size: 1.1rem; max-width: 720px; }
+  .index { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+  .index a {
+    border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px;
+    font-size: .9rem; color: var(--text); background: var(--bg-soft);
+  }
+  .index a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+  .note { margin-top: 22px; font-size: .88rem; color: var(--muted); }
+
+  section.sol { padding: 72px 0; border-top: 1px solid var(--line); }
+  .num { color: var(--accent); font-family: Georgia, serif; font-size: 1rem; letter-spacing: .1em; margin-bottom: 8px; }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 2rem; margin-bottom: 18px; }
+  .sol > .wrap > p { color: #cfd5df; max-width: 760px; margin-bottom: 16px; }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 26px 0 34px; }
+  .fact { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+  .fact h3 { font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; font-weight: 600; }
+  .fact p { margin: 0; font-size: .95rem; color: var(--muted); }
+
+  .demo {
+    background: var(--bg-deep); border: 1px solid var(--line); border-radius: 14px;
+    padding: 26px; position: relative;
+  }
+  .demo-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+  .demo-head .tag { font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .replay {
+    background: transparent; color: var(--accent); border: 1px solid var(--accent);
+    border-radius: 6px; padding: 6px 14px; font-size: .85rem; cursor: pointer; font-family: inherit;
+  }
+  .replay:hover { background: rgba(168,217,0,.1); }
+  .demo-body { display: flex; gap: 32px; flex-wrap: wrap; align-items: flex-start; }
+  .side { flex: 1; min-width: 270px; }
+  .side h4 { font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; font-weight: 600; }
+
+  /* Telefone */
+  .phone {
+    width: 292px; flex: none; background: #05070a; border-radius: 36px; padding: 10px;
+    border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(0,0,0,.5);
+  }
+  .screen { border-radius: 27px; overflow: hidden; height: 470px; display: flex; flex-direction: column; background: #0b141a; }
+  .screen .bar { padding: 11px 14px; display: flex; align-items: center; gap: 10px; font-size: .85rem; background: #202c33; }
+  .screen .bar small { display: block; color: #8696a0; font-size: .7rem; line-height: 1.2; }
+  .avatar {
+    width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: #12151C;
+    display: grid; place-items: center; font-weight: 700; font-size: .8rem; flex: none;
+  }
+  .chat { flex: 1; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 8px; scrollbar-width: none; }
+  .chat::-webkit-scrollbar { display: none; }
+  .msg { max-width: 84%; padding: 8px 11px; border-radius: 10px; font-size: .8rem; line-height: 1.4; animation: pop .28s ease both; color: #e9edef; }
+  .msg.in { align-self: flex-start; background: #202c33; border-top-left-radius: 2px; }
+  .msg.out { align-self: flex-end; background: #005c4b; border-top-right-radius: 2px; }
+  .typing { align-self: flex-end; background: #005c4b; padding: 11px 13px; border-radius: 10px; display: flex; gap: 4px; }
+  .typing i { width: 6px; height: 6px; border-radius: 50%; background: #9fd8cb; animation: blink 1s infinite; }
+  .typing i:nth-child(2) { animation-delay: .15s; }
+  .typing i:nth-child(3) { animation-delay: .3s; }
+  .screen.ig { background: #000; }
+  .screen.ig .bar { background: linear-gradient(45deg, #f09433, #dc2743 55%, #bc1888); color: #fff; }
+  .screen.ig .bar small { color: rgba(255,255,255,.8); }
+  .screen.ig .msg.out { background: #3797f0; }
+  .screen.ig .msg.in { background: #262626; }
+  .screen.ig .typing { background: #3797f0; }
+  .screen.ig .typing i { background: #dbeafe; }
+  .msg a { color: #fff; text-decoration: underline; }
+  @keyframes pop { from { opacity: 0; transform: translateY(8px) scale(.97); } to { opacity: 1; transform: none; } }
+  @keyframes blink { 0%, 80%, 100% { opacity: .3; } 40% { opacity: 1; } }
+
+  /* Registro de ações */
+  .log { list-style: none; }
+  .log li {
+    padding: 10px 14px; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 8px;
+    color: var(--muted); font-size: .9rem; display: flex; gap: 12px; align-items: flex-start;
+    opacity: .4; transition: all .35s ease;
+  }
+  .log li::before { content: "○"; color: var(--muted); flex: none; }
+  .log li.done { opacity: 1; color: var(--text); border-color: var(--accent-dim); background: rgba(168,217,0,.05); }
+  .log li.done::before { content: "✓"; color: var(--accent); font-weight: 700; }
+
+  /* Cadência (Instagram) */
+  .cadence { display: flex; gap: 10px; margin-bottom: 22px; flex-wrap: wrap; }
+  .cad {
+    flex: 1; min-width: 130px; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px;
+    opacity: .4; transition: all .35s ease;
+  }
+  .cad b { display: block; color: var(--accent); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; }
+  .cad span { font-size: .85rem; color: var(--text); }
+  .cad.done { opacity: 1; border-color: var(--accent-dim); background: rgba(168,217,0,.05); }
+  .funnel .row { display: grid; grid-template-columns: 150px 1fr 40px; gap: 10px; align-items: center; margin-bottom: 9px; font-size: .86rem; color: var(--muted); }
+  .funnel .track { height: 10px; background: var(--bg-soft); border-radius: 6px; overflow: hidden; }
+  .funnel .fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--accent-dim), var(--accent)); border-radius: 6px; transition: width .6s ease; }
+  .funnel .val { text-align: right; color: var(--text); font-variant-numeric: tabular-nums; }
+
+  /* Calendário */
+  .cal { display: grid; grid-template-columns: 46px repeat(5, 1fr); gap: 6px; font-size: .78rem; }
+  .cal .h { color: var(--muted); text-align: center; padding: 4px 0; }
+  .cal .t { color: var(--muted); display: flex; align-items: center; justify-content: flex-end; padding-right: 6px; }
+  .cal .s {
+    height: 38px; border-radius: 6px; display: grid; place-items: center; font-size: .7rem;
+    border: 1px dashed var(--line); color: var(--muted); transition: all .35s ease;
+  }
+  .cal .s.busy { background: #1e2430; border: 1px solid #1e2430; color: #4a5365; }
+  .cal .s.prop { border: 1px solid var(--accent-dim); color: var(--accent); background: rgba(168,217,0,.08); animation: pulse 1.4s ease-in-out infinite; }
+  .cal .s.fade { opacity: .25; animation: none; }
+  .cal .s.booked { background: var(--accent); color: #12151C; border-color: var(--accent); font-weight: 700; animation: none; }
+  @keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(168,217,0,.35); } 50% { box-shadow: 0 0 0 6px rgba(168,217,0,0); } }
+  .legend { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 14px; font-size: .78rem; color: var(--muted); }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: middle; }
+
+  /* Qualificação */
+  .tabs { display: flex; gap: 8px; margin-bottom: 22px; flex-wrap: wrap; }
+  .tab {
+    background: var(--bg-soft); color: var(--muted); border: 1px solid var(--line);
+    border-radius: 8px; padding: 8px 14px; font-size: .88rem; cursor: pointer; font-family: inherit;
+  }
+  .tab.on { color: var(--accent); border-color: var(--accent); }
+  .qual { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 28px; }
+  .fields { list-style: none; }
+  .fields li { display: flex; justify-content: space-between; gap: 14px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
+  .fields li span:first-child { color: var(--muted); flex: none; }
+  .fields li span:last-child { text-align: right; }
+  .gate { margin-top: 14px; font-size: .88rem; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--line); color: var(--muted); }
+  .gate.ok { border-color: var(--accent-dim); color: var(--text); }
+  .gate.stop { border-color: #c0564b; color: #f0b3ac; background: rgba(192,86,75,.08); }
+  .crit { margin-bottom: 11px; font-size: .86rem; }
+  .crit .top { display: flex; justify-content: space-between; color: var(--muted); margin-bottom: 4px; }
+  .crit .top b { color: var(--text); font-weight: 500; font-variant-numeric: tabular-nums; }
+  .crit .track { height: 8px; background: var(--bg-soft); border-radius: 5px; overflow: hidden; }
+  .crit .fill { height: 100%; width: 0; background: var(--accent); border-radius: 5px; transition: width .9s ease; }
+  .score { display: flex; align-items: center; gap: 22px; margin-top: 20px; flex-wrap: wrap; }
+  .ring { position: relative; width: 120px; height: 120px; flex: none; }
+  .ring svg { transform: rotate(-90deg); }
+  .ring circle { fill: none; stroke-width: 10; }
+  .ring .bg { stroke: var(--bg-soft); }
+  .ring .fg { stroke: var(--accent); stroke-linecap: round; stroke-dasharray: 326.7; stroke-dashoffset: 326.7; transition: stroke-dashoffset 1s ease, stroke .4s; }
+  .ring .n { position: absolute; inset: 0; display: grid; place-items: center; font-family: Georgia, serif; font-size: 2rem; }
+  .verdict { flex: 1; min-width: 200px; }
+  .badge { display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 8px; }
+  .badge.q { background: var(--accent); color: #12151C; }
+  .badge.n { background: var(--warn); color: #12151C; }
+  .badge.c { background: var(--cold); color: #fff; }
+  .verdict p { font-size: .9rem; color: var(--muted); margin: 0; }
+  .rules { margin-top: 18px; font-size: .8rem; color: var(--muted); }
+
+  /* Plataforma */
+  svg.arch { width: 100%; height: auto; max-width: 760px; flex: 1 1 100%; margin: 0 auto; }
+  #demo-plat .side { flex: 1 1 100%; }
+  #demo-plat .feed { min-height: 0; }
+  .arch .node { fill: var(--bg-soft); stroke: var(--line); stroke-width: 1.5; }
+  .arch .node.main { stroke: var(--accent-dim); fill: rgba(168,217,0,.06); }
+  .arch text { fill: var(--text); font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  .arch .t1 { font-size: 13px; font-weight: 600; }
+  .arch .t2 { font-size: 10px; fill: var(--muted); }
+  .arch .wire { fill: none; stroke: var(--line); stroke-width: 1.5; stroke-dasharray: 4 5; }
+  .arch .dot { fill: var(--accent); }
+  .feed { list-style: none; min-height: 250px; }
+  .feed li {
+    padding: 9px 12px; border-left: 3px solid var(--accent); background: var(--bg-soft);
+    border-radius: 0 8px 8px 0; margin-bottom: 8px; font-size: .86rem; animation: pop .3s ease both;
+  }
+  .feed li small { display: block; color: var(--muted); font-size: .72rem; }
+  .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 8px; }
+  .kpi { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 8px; padding: 10px; text-align: center; }
+  .kpi b { display: block; font-family: Georgia, serif; font-size: 1.4rem; font-weight: 400; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .kpi span { font-size: .72rem; color: var(--muted); }
+
+  .chain { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 24px 0 8px; }
+  .chain span.p { border: 1px solid var(--accent-dim); border-radius: 999px; padding: 6px 14px; font-size: .88rem; }
+  .chain span.a { color: var(--accent); }
+  .closing { padding: 72px 0 96px; border-top: 1px solid var(--line); }
+  .closing p { color: #cfd5df; max-width: 700px; margin-bottom: 22px; }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 6px; font-weight: 600; font-size: .95rem; background: var(--accent); color: #12151C; }
+  .btn:hover { background: var(--accent-dim); text-decoration: none; }
+  footer { border-top: 1px solid var(--line); padding: 30px 0 50px; color: var(--muted); font-size: .9rem; }
+
+  @media (max-width: 640px) {
+    header.top nav a { margin-left: 12px; font-size: .84rem; }
+    .demo { padding: 16px; }
+    .phone { margin: 0 auto; }
+    .funnel .row { grid-template-columns: 110px 1fr 34px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .msg, .feed li { animation: none; }
+    .typing i, .cal .s.prop { animation: none; }
+    .arch .dot { display: none; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Leandro Vieira</a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a class="on" href="solucoes.html">Soluções</a>
+      <a href="index.html#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div class="eyebrow">Catálogo de soluções</div>
+    <h1>Cinco soluções de IA para atender, vender e operar com menos esforço manual.</h1>
+    <p class="lead">Cada solução abaixo traz uma simulação animada do fluxo, do primeiro contato do cliente até a entrega ao time comercial, para que você enxergue o que acontece em cada etapa antes de contratar.</p>
+    <div class="index">
+      <a href="#whatsapp">1. Atendimento no WhatsApp</a>
+      <a href="#instagram">2. Social selling no Instagram</a>
+      <a href="#agendamento">3. Agente de agendamento</a>
+      <a href="#qualificacao">4. Qualificação de leads</a>
+      <a href="#plataformas">5. Plataformas sob medida</a>
+    </div>
+    <p class="note">Todas as conversas, empresas, nomes e números exibidos nas simulações são fictícios e servem apenas para ilustrar o funcionamento.</p>
+  </div>
+
+  <!-- 1. WHATSAPP -->
+  <section class="sol" id="whatsapp">
+    <div class="wrap">
+      <div class="num">01</div>
+      <h2>Agente de atendimento no WhatsApp</h2>
+      <p>Um agente que responde clientes e leads em segundos, a qualquer hora, com base nas informações reais da empresa, como serviços, valores de referência, horários e políticas. Quando a conversa pede uma pessoa, ele transfere para o time com o resumo do que já foi dito, e o cliente não precisa repetir nada.</p>
+      <div class="facts">
+        <div class="fact"><h3>Para quem serve</h3><p>Empresas de serviços que recebem muitas mensagens repetidas e perdem oportunidades fora do horário comercial ou nos picos de demanda.</p></div>
+        <div class="fact"><h3>Como se conecta ao processo</h3><p>Integra-se ao número de WhatsApp da empresa, ao CRM e às regras de transferência, com fluxos construídos em n8n e documentados para o time manter.</p></div>
+      </div>
+
+      <div class="demo" id="demo-whatsapp">
+        <div class="demo-head"><span class="tag">Simulação ilustrativa · escritório de contabilidade fictício</span><button class="replay" data-replay>↻ Reproduzir novamente</button></div>
+        <div class="demo-body">
+          <div class="phone"><div class="screen">
+            <div class="bar"><div class="avatar">CE</div><div>Contábil Exemplo<small>assistente virtual · online</small></div></div>
+            <div class="chat"></div>
+          </div></div>
+          <div class="side">
+            <h4>O que o agente faz nos bastidores</h4>
+            <ul class="log">
+              <li>Identifica a intenção da mensagem: pedido de serviço</li>
+              <li>Consulta a base de conhecimento da empresa</li>
+              <li>Coleta os dados de qualificação durante a conversa</li>
+              <li>Registra o lead no CRM com o resumo</li>
+              <li>Transfere para a consultora humana com o contexto completo</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. INSTAGRAM -->
+  <section class="sol" id="instagram">
+    <div class="wrap">
+      <div class="num">02</div>
+      <h2>Social selling no Instagram</h2>
+      <p>Uma esteira de prospecção que identifica perfis de empresas com sinais de compra, prepara a mensagem de abertura personalizada e conduz uma cadência de contatos até o convite para uma conversa. O lote de mensagens passa pela revisão de uma pessoa antes do envio, e o vendedor assume apenas as conversas em que o lead já demonstrou interesse.</p>
+      <div class="facts">
+        <div class="fact"><h3>Para quem serve</h3><p>Negócios de serviços que vendem para outras empresas e precisam de um fluxo previsível de conversas qualificadas, sem depender apenas de indicação.</p></div>
+        <div class="fact"><h3>Como se conecta ao processo</h3><p>Os leads entram em uma planilha ou CRM com o status de cada abordagem, e as respostas positivas seguem para a qualificação e o agendamento.</p></div>
+      </div>
+
+      <div class="demo" id="demo-instagram">
+        <div class="demo-head"><span class="tag">Simulação ilustrativa · estúdio de arquitetura fictício</span><button class="replay" data-replay>↻ Reproduzir novamente</button></div>
+        <div class="demo-body">
+          <div class="phone"><div class="screen ig">
+            <div class="bar"><div class="avatar">M</div><div>studio.marina<small>mensagem direta</small></div></div>
+            <div class="chat"></div>
+          </div></div>
+          <div class="side">
+            <h4>Cadência de contato</h4>
+            <div class="cadence">
+              <div class="cad"><b>Dia 0</b><span>Mensagem de abertura</span></div>
+              <div class="cad"><b>Dia 2</b><span>Conteúdo útil enviado</span></div>
+              <div class="cad"><b>Dia 5</b><span>Convite para o papo</span></div>
+            </div>
+            <h4>Resultado de um lote ilustrativo</h4>
+            <div class="funnel">
+              <div class="row"><span>Perfis com sinal de compra</span><div class="track"><div class="fill" data-pct="100"></div></div><span class="val" data-to="120">0</span></div>
+              <div class="row"><span>Mensagens enviadas</span><div class="track"><div class="fill" data-pct="40"></div></div><span class="val" data-to="48">0</span></div>
+              <div class="row"><span>Respostas</span><div class="track"><div class="fill" data-pct="12"></div></div><span class="val" data-to="14">0</span></div>
+              <div class="row"><span>Papos agendados</span><div class="track"><div class="fill" data-pct="5"></div></div><span class="val" data-to="6">0</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. AGENDAMENTO -->
+  <section class="sol" id="agendamento">
+    <div class="wrap">
+      <div class="num">03</div>
+      <h2>Agente de agendamento</h2>
+      <p>Um agente que oferece horários reais da agenda da equipe, confirma o compromisso, envia lembretes antes do encontro e reagenda quando o cliente precisa mudar. A troca de mensagens para encontrar um horário deixa de consumir o tempo do time, e as faltas diminuem com os lembretes automáticos.</p>
+      <div class="facts">
+        <div class="fact"><h3>Para quem serve</h3><p>Clínicas, consultorias, escritórios e estúdios que vivem de reuniões e atendimentos marcados e perdem horas coordenando agendas pelo WhatsApp.</p></div>
+        <div class="fact"><h3>Como se conecta ao processo</h3><p>Lê a disponibilidade do Google Agenda ou de outro calendário, grava a confirmação, dispara os lembretes e avisa o responsável sobre cada alteração.</p></div>
+      </div>
+
+      <div class="demo" id="demo-agenda">
+        <div class="demo-head"><span class="tag">Simulação ilustrativa · clínica fictícia</span><button class="replay" data-replay>↻ Reproduzir novamente</button></div>
+        <div class="demo-body">
+          <div class="phone"><div class="screen">
+            <div class="bar"><div class="avatar">CE</div><div>Clínica Exemplo<small>assistente de agenda · online</small></div></div>
+            <div class="chat"></div>
+          </div></div>
+          <div class="side">
+            <h4>Agenda da semana</h4>
+            <div class="cal"></div>
+            <div class="legend">
+              <span><i style="background:#1e2430"></i>Ocupado</span>
+              <span><i style="border:1px dashed var(--line)"></i>Livre</span>
+              <span><i style="background:rgba(168,217,0,.3);border:1px solid var(--accent-dim)"></i>Oferecido</span>
+              <span><i style="background:var(--accent)"></i>Confirmado</span>
+            </div>
+            <ul class="log" style="margin-top:20px">
+              <li>Consulta a disponibilidade na agenda</li>
+              <li>Oferece três horários ao cliente</li>
+              <li>Grava a confirmação no calendário</li>
+              <li>Programa o lembrete para 24 horas antes</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. QUALIFICAÇÃO -->
+  <section class="sol" id="qualificacao">
+    <div class="wrap">
+      <div class="num">04</div>
+      <h2>Agente de qualificação de leads</h2>
+      <p>Um agente que conversa com cada lead ou aplica um formulário inteligente e atribui uma pontuação por critérios ponderados: orçamento, urgência, porte da empresa, maturidade digital e aderência da dor ao que a consultoria resolve. Dois portões eliminatórios retiram da fila quem não tem empresa constituída ou recusa contratar o serviço, e o vendedor recebe somente os leads que merecem o seu tempo.</p>
+      <div class="facts">
+        <div class="fact"><h3>Para quem serve</h3><p>Times comerciais pequenos que recebem leads de várias origens e gastam energia com contatos que nunca vão comprar.</p></div>
+        <div class="fact"><h3>Como se conecta ao processo</h3><p>Os critérios e os pesos são definidos junto com a empresa. Cada lead segue para o consultor, para uma sequência de nutrição ou para a base fria, de acordo com a pontuação.</p></div>
+      </div>
+
+      <div class="demo" id="demo-qual">
+        <div class="demo-head"><span class="tag">Simulação ilustrativa · escolha um lead</span></div>
+        <div class="tabs">
+          <button class="tab on" data-i="0">Clínica Bem Viver</button>
+          <button class="tab" data-i="1">Loja Sol Nascente</button>
+          <button class="tab" data-i="2">Carlos, estudante</button>
+        </div>
+        <div class="qual">
+          <div>
+            <h4 style="font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px">O que o agente coletou na conversa</h4>
+            <ul class="fields"></ul>
+            <div class="gate"></div>
+          </div>
+          <div>
+            <h4 style="font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:12px">Pontuação por critério</h4>
+            <div class="crits"></div>
+            <div class="score">
+              <div class="ring">
+                <svg width="120" height="120" viewBox="0 0 120 120"><circle class="bg" cx="60" cy="60" r="52"></circle><circle class="fg" cx="60" cy="60" r="52"></circle></svg>
+                <div class="n">0</div>
+              </div>
+              <div class="verdict"><span class="badge"></span><p></p></div>
+            </div>
+            <p class="rules">Regra desta simulação: 60 pontos ou mais qualifica o lead, de 40 a 59 ele entra em nutrição e abaixo de 40 vai para a base fria.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PLATAFORMAS -->
+  <section class="sol" id="plataformas">
+    <div class="wrap">
+      <div class="num">05</div>
+      <h2>Plataformas sob medida</h2>
+      <p>Portais, áreas de cliente, sistemas internos e painéis de gestão construídos para o processo específico de cada empresa, com banco de dados, automações e agentes de IA integrados desde o desenho. A plataforma reúne em um só lugar as informações que hoje ficam espalhadas entre planilhas, mensagens e ferramentas que não conversam entre si.</p>
+      <div class="facts">
+        <div class="fact"><h3>Para quem serve</h3><p>Empresas cujo processo não cabe em ferramentas prontas, ou que já usam várias ferramentas soltas e perdem tempo copiando dados de uma para outra.</p></div>
+        <div class="fact"><h3>Como se conecta ao processo</h3><p>O projeto começa pelo diagnóstico do fluxo atual, avança em fases curtas com entregas testáveis e termina com treinamento do time e documentação.</p></div>
+      </div>
+
+      <div class="demo" id="demo-plat">
+        <div class="demo-head"><span class="tag">Simulação ilustrativa · fluxo de dados de uma plataforma</span><button class="replay" data-replay>↻ Reproduzir novamente</button></div>
+        <div class="demo-body">
+          <svg class="arch" viewBox="0 0 640 310" role="img" aria-label="Diagrama do fluxo de dados entre cliente, plataforma, banco de dados, agentes de IA, integrações e painel de gestão">
+            <path id="w1" class="wire" d="M130 150 L245 150"/>
+            <path id="w2" class="wire" d="M395 133 C450 133 450 48 510 48"/>
+            <path id="w3" class="wire" d="M395 150 L510 150"/>
+            <path id="w4" class="wire" d="M395 167 C450 167 450 252 510 252"/>
+            <path id="w5" class="wire" d="M320 190 L320 238"/>
+
+            <rect class="node" x="20" y="118" width="110" height="64" rx="10"/>
+            <text class="t1" x="75" y="146" text-anchor="middle">Cliente</text>
+            <text class="t2" x="75" y="164" text-anchor="middle">site, app ou portal</text>
+
+            <rect class="node main" x="245" y="110" width="150" height="80" rx="12"/>
+            <text class="t1" x="320" y="146" text-anchor="middle">Plataforma</text>
+            <text class="t2" x="320" y="164" text-anchor="middle">regras do seu negócio</text>
+
+            <rect class="node" x="510" y="20" width="115" height="56" rx="10"/>
+            <text class="t1" x="567" y="44" text-anchor="middle">Banco de dados</text>
+            <text class="t2" x="567" y="61" text-anchor="middle">histórico e cadastros</text>
+
+            <rect class="node" x="510" y="122" width="115" height="56" rx="10"/>
+            <text class="t1" x="567" y="146" text-anchor="middle">Agentes de IA</text>
+            <text class="t2" x="567" y="163" text-anchor="middle">atendem e decidem</text>
+
+            <rect class="node" x="510" y="224" width="115" height="56" rx="10"/>
+            <text class="t1" x="567" y="248" text-anchor="middle">Integrações</text>
+            <text class="t2" x="567" y="265" text-anchor="middle">WhatsApp e CRM</text>
+
+            <rect class="node" x="245" y="238" width="150" height="56" rx="10"/>
+            <text class="t1" x="320" y="262" text-anchor="middle">Painel de gestão</text>
+            <text class="t2" x="320" y="279" text-anchor="middle">indicadores em tempo real</text>
+
+            <circle class="dot" r="5"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite"><mpath href="#w1"/></animateMotion></circle>
+            <circle class="dot" r="5"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite"><mpath href="#w2"/></animateMotion></circle>
+            <circle class="dot" r="5"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite"><mpath href="#w3"/></animateMotion></circle>
+            <circle class="dot" r="5"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite"><mpath href="#w4"/></animateMotion></circle>
+            <circle class="dot" r="5"><animateMotion dur="2.4s" begin="2s" repeatCount="indefinite"><mpath href="#w5"/></animateMotion></circle>
+          </svg>
+          <div class="side">
+            <h4>Eventos da plataforma em tempo real</h4>
+            <ul class="feed"></ul>
+            <div class="kpis">
+              <div class="kpi"><b data-kpi="0">0</b><span>cadastros</span></div>
+              <div class="kpi"><b data-kpi="1">0</b><span>atendimentos</span></div>
+              <div class="kpi"><b data-kpi="2">0</b><span>pagamentos</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <h2>As soluções funcionam juntas</h2>
+      <p>Cada solução pode ser contratada de forma isolada. Em um fluxo completo, a prospecção no Instagram alimenta a qualificação, os leads qualificados seguem para o agendamento, o atendimento no WhatsApp sustenta a conversa do início ao fim e a plataforma sob medida reúne os dados em um painel único.</p>
+      <div class="chain"><span class="p">Instagram</span><span class="a">→</span><span class="p">Qualificação</span><span class="a">→</span><span class="p">Agendamento</span><span class="a">→</span><span class="p">WhatsApp</span><span class="a">→</span><span class="p">Plataforma</span></div>
+      <p style="margin-top:26px">Se você quer ver como isso ficaria no processo da sua empresa, o primeiro passo é uma conversa para mapear o seu fluxo comercial atual.</p>
+      <a class="btn" href="index.html#contato">Falar comigo</a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Leandro Vieira. São Paulo, Brasil.</div></footer>
+
+<script>
+(() => {
+  const CANCEL = Symbol('cancel');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt !== undefined) e.textContent = txt; return e; };
+
+  function register(id, fn) {
+    const root = document.getElementById(id);
+    let tok = 0, started = false;
+    async function play() {
+      const my = ++tok;
+      const c = { async wait(ms) { await sleep(reduce ? 0 : ms); if (my !== tok) throw CANCEL; } };
+      try { await fn(root, c); } catch (e) { if (e !== CANCEL) console.error(e); }
+    }
+    root.querySelectorAll('[data-replay]').forEach(b => b.addEventListener('click', play));
+    new IntersectionObserver((entries, obs) => {
+      entries.forEach(en => { if (en.isIntersecting && !started) { started = true; play(); obs.disconnect(); } });
+    }, { threshold: 0.3 }).observe(root);
+  }
+
+  // Auxiliares de conversa
+  function push(box, who, html) {
+    const m = el('div', 'msg ' + who); m.innerHTML = html; box.appendChild(m); box.scrollTop = box.scrollHeight; return m;
+  }
+  async function client(c, box, html) { await c.wait(800); push(box, 'in', html); await c.wait(450); }
+  async function agent(c, box, html, ms) {
+    const t = el('div', 'typing'); t.innerHTML = '<i></i><i></i><i></i>';
+    box.appendChild(t); box.scrollTop = box.scrollHeight;
+    await c.wait(ms || 1100); t.remove(); push(box, 'out', html); await c.wait(500);
+  }
+  const logItems = root => root.querySelectorAll('.log li');
+  const resetLog = root => logItems(root).forEach(li => li.classList.remove('done'));
+  const mark = (root, i) => { const li = logItems(root)[i]; if (li) li.classList.add('done'); };
+
+  // 1. WhatsApp
+  register('demo-whatsapp', async (root, c) => {
+    const box = root.querySelector('.chat'); box.innerHTML = ''; resetLog(root);
+    await client(c, box, 'Boa tarde! Vocês fazem a contabilidade de empresa do Simples Nacional?'); mark(root, 0);
+    await agent(c, box, 'Boa tarde! Aqui é a assistente da Contábil Exemplo. Fazemos sim: abertura, contabilidade mensal e planejamento tributário para empresas do Simples Nacional.'); mark(root, 1);
+    await agent(c, box, 'Para indicar o plano certo, posso fazer duas perguntas rápidas?', 800);
+    await client(c, box, 'Pode');
+    await agent(c, box, 'Quantos funcionários a empresa tem hoje e qual o faturamento mensal aproximado?');
+    await client(c, box, '3 funcionários, uns 60 mil por mês'); mark(root, 2);
+    await agent(c, box, 'Perfeito, esse perfil se encaixa no plano Empresa. Vou pedir para a Camila, nossa consultora, te chamar ainda hoje com a proposta. Prefere ligação ou mensagem?', 1400); mark(root, 3);
+    await client(c, box, 'Mensagem mesmo');
+    await agent(c, box, 'Combinado! A Camila te escreve aqui neste número até as 17h. Obrigada pelo contato.'); mark(root, 4);
+  });
+
+  // 2. Instagram
+  async function countUp(c, node, to) {
+    const steps = 18;
+    for (let i = 1; i <= steps; i++) { node.textContent = Math.round(to * i / steps); await c.wait(28); }
+  }
+  register('demo-instagram', async (root, c) => {
+    const box = root.querySelector('.chat'); box.innerHTML = '';
+    const cads = root.querySelectorAll('.cad'); cads.forEach(x => x.classList.remove('done'));
+    root.querySelectorAll('.funnel .fill').forEach(f => f.style.width = '0');
+    root.querySelectorAll('.funnel .val').forEach(v => v.textContent = '0');
+
+    await agent(c, box, 'Oi, Marina! Vi que o estúdio abriu agenda para o segundo semestre. Como vocês estão captando novos clientes hoje?', 1000); cads[0].classList.add('done');
+    await client(c, box, 'Oi! Principalmente indicação e o próprio Instagram.');
+    await agent(c, box, 'Faz sentido. Estúdios que dependem de indicação costumam sentir os meses de baixa. Montei um roteiro curto para retomar orçamentos parados, posso te enviar?', 1400);
+    await client(c, box, 'Pode sim'); cads[1].classList.add('done');
+    await agent(c, box, 'Aqui está o roteiro. Se quiser conversar 20 minutos sobre aplicar isso no seu estúdio, escolha um horário: <a href="#instagram">link do papo</a>', 1300); cads[2].classList.add('done');
+    await c.wait(500);
+
+    const fills = root.querySelectorAll('.funnel .fill'), vals = root.querySelectorAll('.funnel .val');
+    for (let i = 0; i < vals.length; i++) {
+      fills[i].style.width = fills[i].dataset.pct + '%';
+      await countUp(c, vals[i], +vals[i].dataset.to);
+    }
+  });
+
+  // 3. Agendamento
+  const DAYS = ['Seg', 'Ter', 'Qua', 'Qui', 'Sex'];
+  const TIMES = ['9h', '10h', '14h', '16h'];
+  const GRID = [ // b = ocupado, f = livre
+    ['b', 'b', 'f', 'b', 'f'],
+    ['b', 'f', 'f', 'b', 'b'],
+    ['f', 'f', 'b', 'b', 'f'],
+    ['b', 'b', 'f', 'f', 'b']
+  ];
+  const PROPOSED = [[2, 1], [1, 2], [3, 3]]; // [linha, coluna]: Ter 14h, Qua 10h, Qui 16h
+  register('demo-agenda', async (root, c) => {
+    const box = root.querySelector('.chat'); box.innerHTML = ''; resetLog(root);
+    const cal = root.querySelector('.cal'); cal.innerHTML = '';
+    cal.appendChild(el('div', 'h', ''));
+    DAYS.forEach(d => cal.appendChild(el('div', 'h', d)));
+    const cells = [];
+    TIMES.forEach((t, r) => {
+      cal.appendChild(el('div', 't', t));
+      cells[r] = [];
+      DAYS.forEach((d, k) => {
+        const s = el('div', 's' + (GRID[r][k] === 'b' ? ' busy' : ''), GRID[r][k] === 'b' ? '' : 'livre');
+        cal.appendChild(s); cells[r][k] = s;
+      });
+    });
+
+    await client(c, box, 'Quero marcar uma consulta de avaliação'); mark(root, 0);
+    await c.wait(300);
+    PROPOSED.forEach(([r, k]) => cells[r][k].classList.add('prop'));
+    await agent(c, box, 'Claro! Tenho estes horários livres esta semana: terça às 14h, quarta às 10h e quinta às 16h. Qual prefere?', 1300); mark(root, 1);
+    await client(c, box, 'Quarta, 10h');
+    PROPOSED.forEach(([r, k]) => { if (!(r === 1 && k === 2)) cells[r][k].classList.add('fade'); });
+    const chosen = cells[1][2]; chosen.classList.remove('prop'); chosen.classList.add('booked'); chosen.textContent = 'Você';
+    await c.wait(400);
+    await agent(c, box, 'Reservado: quarta, às 10h. Enviei a confirmação para o seu e-mail.', 1000); mark(root, 2);
+    await agent(c, box, 'Vou te lembrar 24 horas antes. Se precisar remarcar, é só responder aqui.', 900); mark(root, 3);
+  });
+
+  // 4. Qualificação
+  const CRIT = [['Orçamento', 25], ['Urgência', 25], ['Porte da empresa', 20], ['Maturidade digital', 15], ['Aderência da dor', 15]];
+  const LEADS = [
+    { fields: [['Segmento', 'Saúde e bem-estar'], ['Faturamento', 'R$ 180 mil por mês'], ['Equipe', '14 pessoas'], ['Dor relatada', 'Perde pacientes por demorar a responder'], ['Prazo', 'Resolver neste mês'], ['Orçamento', 'Reservado neste trimestre']],
+      scores: [22, 20, 18, 10, 14], gate: { ok: true, text: 'Portões eliminatórios: empresa constituída e interesse em contratar confirmados.' } },
+    { fields: [['Segmento', 'Varejo de moda'], ['Faturamento', 'R$ 35 mil por mês'], ['Equipe', '4 pessoas'], ['Dor relatada', 'Quer vender mais, sem clareza do caminho'], ['Prazo', 'Talvez no próximo semestre'], ['Orçamento', 'Ainda não definido']],
+      scores: [10, 8, 12, 10, 12], gate: { ok: true, text: 'Portões eliminatórios: empresa constituída e interesse em contratar confirmados.' } },
+    { fields: [['Segmento', 'Não informado'], ['Faturamento', 'Sem empresa aberta'], ['Equipe', 'Sem equipe'], ['Dor relatada', 'Curiosidade sobre IA'], ['Prazo', 'Sem prazo'], ['Orçamento', 'Sem orçamento']],
+      scores: [0, 0, 0, 0, 0], gate: { ok: false, text: 'Portão eliminatório acionado: não há empresa constituída, e a pontuação é zerada.' } }
+  ];
+  const VERDICT = {
+    q: ['Qualificado', 'q', 'Encaminhado ao consultor com o resumo da conversa e a pontuação por critério.'],
+    n: ['Nutrição', 'n', 'Entra em uma sequência de conteúdos e volta ao funil quando o cenário da empresa mudar.'],
+    c: ['Base fria', 'c', 'Nenhuma ação comercial imediata, e o contato permanece registrado na base.']
+  };
+  (() => {
+    const root = document.getElementById('demo-qual');
+    const fields = root.querySelector('.fields'), gate = root.querySelector('.gate'), crits = root.querySelector('.crits');
+    const fg = root.querySelector('.ring .fg'), num = root.querySelector('.ring .n');
+    const badge = root.querySelector('.badge'), vtxt = root.querySelector('.verdict p');
+    let tok = 0, started = false;
+
+    async function show(i) {
+      const my = ++tok, L = LEADS[i];
+      root.querySelectorAll('.tab').forEach((t, k) => t.classList.toggle('on', k === i));
+      fields.innerHTML = L.fields.map(f => '<li><span>' + f[0] + '</span><span>' + f[1] + '</span></li>').join('');
+      gate.className = 'gate ' + (L.gate.ok ? 'ok' : 'stop'); gate.textContent = L.gate.text;
+      crits.innerHTML = CRIT.map((c, k) => '<div class="crit"><div class="top"><span>' + c[0] + '</span><b>0 / ' + c[1] + '</b></div><div class="track"><div class="fill"></div></div></div>').join('');
+      const total = L.scores.reduce((a, b) => a + b, 0);
+      const key = total >= 60 ? 'q' : total >= 40 ? 'n' : 'c';
+      badge.textContent = ''; vtxt.textContent = ''; badge.className = 'badge';
+      fg.style.transition = 'none'; fg.style.strokeDashoffset = 326.7; num.textContent = '0'; void fg.getBoundingClientRect();
+      await sleep(reduce ? 0 : 150); if (my !== tok) return;
+      fg.style.transition = reduce ? 'none' : '';
+      const rows = crits.querySelectorAll('.crit');
+      L.scores.forEach((s, k) => {
+        rows[k].querySelector('.fill').style.width = (s / CRIT[k][1] * 100) + '%';
+        rows[k].querySelector('b').textContent = s + ' / ' + CRIT[k][1];
+      });
+      fg.style.strokeDashoffset = 326.7 * (1 - total / 100);
+      const steps = 24;
+      for (let s = 1; s <= steps; s++) { num.textContent = Math.round(total * s / steps); await sleep(reduce ? 0 : 40); if (my !== tok) return; }
+      num.textContent = total;
+      const v = VERDICT[key]; badge.textContent = v[0]; badge.className = 'badge ' + v[1]; vtxt.textContent = v[2];
+    }
+    root.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => show(+t.dataset.i)));
+    new IntersectionObserver((e, o) => { e.forEach(x => { if (x.isIntersecting && !started) { started = true; show(0); o.disconnect(); } }); }, { threshold: 0.3 }).observe(root);
+  })();
+
+  // 5. Plataforma
+  const EVENTS = [
+    ['Novo cadastro no portal do cliente', 'Cliente → Plataforma', 0],
+    ['Agente de IA respondeu uma dúvida sobre prazo', 'Plataforma → Agentes de IA', 1],
+    ['Pagamento confirmado e nota emitida', 'Plataforma → Integrações', 2],
+    ['Novo cadastro no portal do cliente', 'Cliente → Plataforma', 0],
+    ['Agente de IA qualificou um lead e avisou o consultor', 'Agentes de IA → Integrações', 1],
+    ['Histórico do cliente atualizado no banco de dados', 'Plataforma → Banco de dados', null],
+    ['Pagamento confirmado e nota emitida', 'Plataforma → Integrações', 2],
+    ['Indicadores do painel atualizados', 'Plataforma → Painel de gestão', null]
+  ];
+  register('demo-plat', async (root, c) => {
+    const feed = root.querySelector('.feed'); feed.innerHTML = '';
+    const kpis = root.querySelectorAll('[data-kpi]'); const counts = [0, 0, 0];
+    kpis.forEach(k => k.textContent = '0');
+    for (const [txt, sub, kpi] of EVENTS) {
+      await c.wait(1100);
+      const li = el('li'); li.innerHTML = txt + '<small>' + sub + '</small>';
+      feed.insertBefore(li, feed.firstChild);
+      while (feed.children.length > 5) feed.removeChild(feed.lastChild);
+      if (kpi !== null) { counts[kpi]++; kpis[kpi].textContent = counts[kpi]; }
+    }
+  });
+})();
+</script>
+</body>
+</html>
